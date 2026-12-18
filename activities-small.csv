@@ -1,0 +1,5 @@
+id,name,category,cost_usd,duration_minutes,base_score,weather_sensitivity
+A,Outdoor viewpoint,nature,20,90,9,1
+B,Outdoor garden,nature,15,60,7,1
+C,Indoor museum,culture,15,60,7,0
+D,Indoor exhibit,culture,5,30,2,0

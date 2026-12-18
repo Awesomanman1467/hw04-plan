@@ -1,0 +1,13 @@
+id,name,category,cost_usd,duration_minutes,base_score,weather_sensitivity
+A,Outdoor viewpoint,nature,20,90,9,1
+B,Outdoor garden,nature,15,60,7,1
+C,Indoor museum,culture,15,60,7,0
+D,Indoor exhibit,culture,5,30,2,0
+E,River walk,nature,0,45,5,1
+F,Library gallery,culture,0,35,4,0
+G,Coffee break,leisure,6,25,3,0
+H,Outdoor sculpture park,culture,0,60,6,1
+I,Indoor market,leisure,10,50,6,0
+J,Covered overlook,nature,3,30,4,0.4
+K,Small theater,leisure,18,75,8,0
+L,Lakeside picnic,nature,8,55,6,0.8

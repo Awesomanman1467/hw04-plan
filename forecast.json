@@ -1,0 +1,12 @@
+{
+  "timezone": "America/Chicago",
+  "hourly_units": {
+    "precipitation_probability": "%",
+    "temperature_2m": "°C"
+  },
+  "hourly": {
+    "time": ["2026-11-09T12:00", "2026-11-09T13:00", "2026-11-09T14:00"],
+    "precipitation_probability": [0, 40, 80],
+    "temperature_2m": [7.0, 7.5, 8.1]
+  }
+}

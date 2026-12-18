@@ -1,0 +1,4 @@
+# Put one activity ID (A, B, C, or D) on each line, in visit order.
+# Save the file and press R in the app to see your route.
+A
+D
